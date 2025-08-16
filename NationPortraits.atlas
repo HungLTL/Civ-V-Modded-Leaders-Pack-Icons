@@ -1,0 +1,118 @@
+
+NationPortraits.png
+size: 2048, 512
+format: RGBA8888
+filter: MipMapLinearLinear, MipMapLinearLinear
+repeat: none
+NationPortraits/Canada
+  rotate: false
+  xy: 4, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Georgia
+  rotate: false
+  xy: 4, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Israel
+  rotate: false
+  xy: 200, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Khmer
+  rotate: false
+  xy: 200, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Mali
+  rotate: false
+  xy: 396, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Manchu
+  rotate: false
+  xy: 396, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/People's Republic of China
+  rotate: false
+  xy: 592, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Sumer
+  rotate: false
+  xy: 592, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/The Cree
+  rotate: false
+  xy: 788, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/The Franks
+  rotate: false
+  xy: 788, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/The Goths
+  rotate: false
+  xy: 984, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/The Olmecs
+  rotate: false
+  xy: 984, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/The Soviet Union
+  rotate: false
+  xy: 1180, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Vietnam
+  rotate: false
+  xy: 1180, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Xia
+  rotate: false
+  xy: 1376, 200
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+NationPortraits/Yuan
+  rotate: false
+  xy: 1376, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
